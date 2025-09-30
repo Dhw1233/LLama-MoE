@@ -1898,7 +1898,7 @@ struct server_context {
 
         params_base = params;
 
-        llama_init = common_init_from_params(params_base);
+        llama_init = common_init_from_params(params_base); //common.cpp, init model and context, realizing offloading
 
         model = llama_init.model.get();
         ctx   = llama_init.context.get();
